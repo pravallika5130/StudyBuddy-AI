@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Predictor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/predict.css') }}">
+  <script src="{{ url_for('static', filename='js/predict.js') }}" defer></script>
+</head>
+<body>
+  <div class="top-section">
+    <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTlvMnkzemoxeDE1OTl6OThicnYxZDRhMXZocmUwcTNpNWh2Zm9ibiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jW3vKnZLvfnbuljr7J/giphy.gif" alt="Genie animation" class="genie-gif" />
+    <h1 class="title">🔮 Student Predictor</h1>
+
+    <div class="info-box">
+      <h2>📘 How It Works</h2>
+      <p>This tool predicts your learning level based on:</p>
+      <ul>
+        <li><strong>Subject</strong> you're studying</li>
+        <li><strong>Study Hours</strong> and <strong>Motivation</strong></li>
+        <li><strongDifficulty</strong> and <strong>Past Score</strong></li>
+        <li><strong>Test Anxiety</strong> and <strong>Sleep Hours</strong></li>
+        <li><strong>Learning Style</strong> (Visual, Auditory, etc.)</li>
+      </ul>
+      <p>It returns your <strong>Learning Level</strong> and a <strong>Confidence Score</strong> with emoji feedback.</p>
+    </div>
+  </div>
+
+  <div class="predict-container">
+    <form id="predict-form">
+      <div class="form-columns">
+        <div class="column">
+          <div class="input-group"><label>📚 Subject</label><input type="text" name="Subject" required /></div>
+          <div class="input-group"><label>⏱️ Study Hours</label><input type="number" name="StudyHours" step="0.1" required /></div>
+          <div class="input-group"><label>💪 Motivation</label><input type="number" name="Motivation" required /></div>
+          <div class="input-group"><label>🧩 Difficulty</label><input type="number" name="Difficulty" required /></div>
+        </div>
+        <div class="column">
+          <div class="input-group"><label>📊 Past Score</label><input type="number" name="PastScore" required /></div>
+          <div class="input-group"><label>😟 Test Anxiety</label><input type="number" name="TestAnxiety" required /></div>
+          <div class="input-group"><label>🛌 Sleep Hours</label><input type="number" name="SleepHours" step="0.1" required /></div>
+          <div class="input-group">
+            <label>🎨 Learning Style</label>
+            <select name="LearningStyle" required>
+              <option value="">Select style</option>
+              <option value="Visual">Visual</option>
+              <option value="Auditory">Auditory</option>
+              <option value="Reading/Writing">Reading/Writing</option>
+              <option value="Kinesthetic">Kinesthetic</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <button type="submit" class="predict-btn">✨ Predict</button>
+    </form>
+
+    <div id="prediction-output" class="output-box"></div>
+  </div>
+</body>
+</html>

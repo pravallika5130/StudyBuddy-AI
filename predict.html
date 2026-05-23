@@ -1,0 +1,20 @@
+async function sendQuery() {
+  const input = document.getElementById("user-input").value;
+  if (!input.trim()) return;
+
+  const bubble = document.getElementById("speech-bubble");
+  bubble.classList.remove("hidden");
+  bubble.textContent = "Thinking...";
+
+  try {
+    const response = await fetch("/chatbot", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ query: input })
+    });
+    const data = await response.json();
+    bubble.textContent = data.answer || "Sorry, I don't have an answer for that.";
+  } catch (err) {
+    bubble.textContent = "Error connecting to chatbot.";
+  }
+}

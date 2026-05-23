@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>StudyBuddy Materials</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(to right, #1a1a1a, #2a0a3c);
+      color: #ffa500;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .title {
+      font-size: 56px;
+      font-weight: bold;
+      text-shadow: 0 0 12px #ffae42;
+      margin-bottom: 20px;
+    }
+
+    .genie-gif {
+      max-width: 280px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #ffae42;
+      margin-bottom: 30px;
+    }
+
+    .info-box {
+      background-color: #3a1a4d;
+      padding: 20px;
+      margin: 0 auto 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #ffae42;
+      width: 85%;
+      font-size: 18px;
+    }
+
+    .material-card {
+      background-color: #3a1a4d;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #ffae42;
+      width: 80%;
+      margin: 30px auto;
+    }
+
+    .material-card h2 {
+      font-size: 28px;
+      text-shadow: 0 0 8px #ffae42;
+      margin-bottom: 15px;
+    }
+
+    .material-card ul {
+      list-style: none;
+      padding: 0;
+      font-size: 18px;
+    }
+
+    .material-card li {
+      margin: 10px 0;
+    }
+
+    .material-card a {
+      color: #ffa500;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .material-card a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="title">📚 StudyBuddy Materials</h1>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzY2ZGIzdnRieTBndWdtdTJqcDA4OHdhbHFxbGs2aWZ5N2dtd213NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fhAwk4DnqNgw8/giphy.gif" alt="Study Genie" class="genie-gif" />
+
+  <div class="info-box">
+    <p>Explore free, high-quality study resources for Classes 8, 9, and 10 — including textbooks, flashcards, and revision notes from NCERT, Byju’s, Vedantu, Toppr, Khan Academy, and Quizlet.</p>
+  </div>
+
+  <!-- CLASS 8 -->
+  <div class="material-card">
+    <h2>🧠 Class 8 Resources</h2>
+    <ul>
+      <li>📘 <a href="https://ncert.nic.in/textbook.php?le8h1=0-10" target="_blank">NCERT Textbooks</a></li>
+      <li>🧾 <a href="https://www.vedantu.com/revision-notes/cbse-class-8" target="_blank">Vedantu Notes</a></li>
+      <li>🧾 <a href="https://byjus.com/cbse-notes/class-8/" target="_blank">Byju’s Notes</a></li>
+      <li>🗂️ <a href="https://quizlet.com/subject/class-8-science/" target="_blank">Quizlet Science Flashcards</a></li>
+      <li>🗂️ <a href="https://quizlet.com/subject/class-8-maths/" target="_blank">Quizlet Maths Flashcards</a></li>
+    </ul>
+  </div>
+
+  <!-- CLASS 9 -->
+  <div class="material-card">
+    <h2>📚 Class 9 Resources</h2>
+    <ul>
+      <li>📘 <a href="https://ncert.nic.in/textbook.php?ke9h1=0-10" target="_blank">NCERT Textbooks</a></li>
+      <li>🧾 <a href="https://www.toppr.com/guides/ncert-solutions-for-class-9/" target="_blank">Toppr Notes</a></li>
+      <li>🧾 <a href="https://www.vedantu.com/revision-notes/cbse-class-9" target="_blank">Vedantu Notes</a></li>
+      <li>🗂️ <a href="https://quizlet.com/subject/class-9-science/" target="_blank">Quizlet Science Flashcards</a></li>
+      <li>🗂️ <a href="https://quizlet.com/subject/class-9-maths/" target="_blank">Quizlet Maths Flashcards</a></li>
+    </ul>
+  </div>
+
+  <!-- CLASS 10 -->
+  <div class="material-card">
+    <h2>📖 Class 10 Resources</h2>
+    <ul>
+      <li>📘 <a href="https://ncert.nic.in/textbook.php?ke10h1=0-10" target="_blank">NCERT Textbooks</a></li>
+      <li>🧾 <a href="https://byjus.com/cbse-notes/class-10/" target="_blank">Byju’s Notes</a></li>
+      <li>🧾 <a href="https://www.vedantu.com/revision-notes/cbse-class-10" target="_blank">Vedantu Notes</a></li>
+      <li>🧾 <a href="https://www.toppr.com/guides/ncert-solutions-for-class-10/" target="_blank">Toppr Notes</a></li>
+      <li>🗂️ <a href="https://quizlet.com/subject/class-10-science/" target="_blank">Quizlet Science Flashcards</a></li>
+      <li>🗂️ <a href="https://quizlet.com/subject/class-10-maths/" target="_blank">Quizlet Maths Flashcards</a></li>
+    </ul>
+  </div>
+
+  <!-- EXTRA LEARNING -->
+  <div class="material-card">
+    <h2>🎓 Extra Learning</h2>
+    <ul>
+      <li>🎥 <a href="https://hi.khanacademy.org/" target="_blank">Khan Academy (CBSE 8–10)</a></li>
+      <li>📺 <a href="https://www.youtube.com/@MagnetBrainsEducation" target="_blank">Magnet Brains YouTube</a></li>
+      <li>📺 <a href="https://www.youtube.com/@ExamFearEducation" target="_blank">ExamFear Education</a></li>
+      <li>📺 <a href="https://www.youtube.com/@Vedantu9and10" target="_blank">Vedantu Class 9 & 10</a></li>
+    </ul>
+  </div>
+
+</body>
+</html>

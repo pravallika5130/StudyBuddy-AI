@@ -1,0 +1,48 @@
+document.addEventListener("DOMContentLoaded", async () => {
+  const ctx = document.getElementById("progressChart").getContext("2d");
+
+  try {
+    const response = await fetch("/tracker/data");
+    const data = await response.json();
+    console.log("Tracker data:", data);
+
+    if (!data.labels.length || !data.scores.length) {
+      console.error("No data received from /tracker/data");
+      return;
+    }
+
+    new Chart(ctx, {
+      type: "line",
+      data: {
+        labels: data.labels,
+        datasets: [{
+          label: "Performance Score",
+          data: data.scores,
+          borderColor: "#ffa500",
+          backgroundColor: "rgba(255, 165, 0, 0.2)",
+          fill: true,
+          tension: 0.3,
+          pointBackgroundColor: "#ffae42",
+          pointBorderColor: "#fff"
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: {
+            labels: {
+              color: "#f5f5dc",
+              font: { family: "Cairo", size: 14 }
+            }
+          }
+        },
+        scales: {
+          x: { ticks: { color: "#f5f5dc" }, grid: { color: "#444" } },
+          y: { ticks: { color: "#f5f5dc" }, grid: { color: "#444" } }
+        }
+      }
+    });
+  } catch (err) {
+    console.error("Error loading chart:", err);
+  }
+});

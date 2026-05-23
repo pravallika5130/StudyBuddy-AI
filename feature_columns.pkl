@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I improve my concentration while studying?",
+    "answer": "Try the Pomodoro technique: study for 25 minutes, then take a 5-minute break. Repeat."
+  },
+  {
+    "question": "What is the best time to study?",
+    "answer": "Early morning or late evening when distractions are minimal. Choose what suits your rhythm."
+  },
+  {
+    "question": "How do I stay motivated?",
+    "answer": "Set small goals, reward yourself, and track progress. Visual reminders help too!"
+  },
+  {
+    "question": "What is a visual learner?",
+    "answer": "Someone who learns best through diagrams, charts, and visual aids."
+  },
+  {
+    "question": "How much sleep should a student get?",
+    "answer": "Ideally 7–8 hours. Sleep improves memory, focus, and emotional balance."
+  },
+  {
+    "question": "How do I reduce test anxiety?",
+    "answer": "Practice mock tests, breathe deeply, and prepare early. Confidence reduces anxiety."
+  },
+  {
+    "question": "How can I revise effectively?",
+    "answer": "Use flashcards, teach someone else, and space out your revision over days."
+  },
+  {
+    "question": "What is the best way to learn math?",
+    "answer": "Practice problems daily, understand concepts visually, and review mistakes carefully."
+  },
+  {
+    "question": "How do I prepare for exams?",
+    "answer": "Make a schedule, revise regularly, solve past papers, and sleep well before the exam."
+  },
+  {
+    "question": "What is kinesthetic learning?",
+    "answer": "Learning by doing — using hands-on activities, experiments, and movement."
+  }
+]

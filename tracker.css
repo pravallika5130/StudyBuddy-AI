@@ -1,0 +1,49 @@
+import pandas as pd
+import json
+import os
+from datetime import datetime
+
+# Paths
+log_path = "App/model/tracker_log.csv"
+json_path = "App/model/tracker.json"
+full_log_path = "App/model/prediction_log.csv"
+
+# Initialize files if missing
+def initialize_tracker():
+    os.makedirs("App/model", exist_ok=True)
+
+    if not os.path.exists(log_path):
+        pd.DataFrame(columns=["Timestamp", "LearningLevel"]).to_csv(log_path, index=False)
+    if not os.path.exists(full_log_path):
+        pd.DataFrame(columns=["Timestamp", "Subject", "StudyHours", "Motivation", "Difficulty",
+                              "PastScore", "TestAnxiety", "SleepHours", "LearningStyle", "LearningLevel"]).to_csv(full_log_path, index=False)
+    if not os.path.exists(json_path):
+        with open(json_path, "w") as f:
+            json.dump({"Beginner": 0, "Intermediate": 0, "Advanced": 0}, f)
+
+# Log prediction
+def log_prediction(input_data, predicted_level):
+    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
+    # Append to tracker_log.csv
+    log_df = pd.read_csv(log_path)
+    new_log = pd.DataFrame([{"Timestamp": timestamp, "LearningLevel": predicted_level}])
+    log_df = pd.concat([log_df, new_log], ignore_index=True)
+    log_df.to_csv(log_path, index=False)
+
+    # Append full input + prediction to prediction_log.csv
+    input_data["Timestamp"] = timestamp
+    input_data["LearningLevel"] = predicted_level
+    full_df = pd.read_csv(full_log_path)
+    new_full = pd.DataFrame([input_data])
+    full_df = pd.concat([full_df, new_full], ignore_index=True)
+    full_df.to_csv(full_log_path, index=False)
+
+    # Update tracker.json
+    with open(json_path, "r") as f:
+        summary = json.load(f)
+    summary[predicted_level] += 1
+    with open(json_path, "w") as f:
+        json.dump(summary, f)
+
+    print(f"✅ Logged prediction: {predicted_level} at {timestamp}")

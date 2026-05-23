@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>StudyBuddy Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+</head>
+<body>
+  <div class="top-section">
+    <h1 class="title">✨ Welcome to StudyBuddy</h1>
+    <div class="info-box">
+      <p><strong>StudyBuddy</strong> is your smart learning companion. It adapts to your performance, predicts your learning level, recommends content, and gives glowing feedback .</p>
+      <p>Scroll down to explore all the components that make StudyBuddy magical!</p>
+    </div>
+  </div>
+
+  <div class="component-section">
+    <div class="component-card">
+      <h2>🎯 Student Predictor</h2>
+      <p>Predict your learning level and confidence score based on your study habits and mindset.</p>
+      <a href="/predict">Try Predictor →</a>
+    </div>
+
+  <div class="component-card">
+  <h2>📊 Tracker</h2>
+  <p>Visualize your progress with roulette animation and glowing student graphs.</p>
+  <a href="/tracker">View Tracker →</a>
+</div>
+
+<div class="component-card">
+  <h2>💬 Chatbot</h2>
+  <p>Ask questions, get feedback, and interact with your genie tutor.</p>
+  <a href="/chatbot">Open Chatbot →</a>
+</div>
+
+    <div class="component-card">
+      <h2>🧠 Dashboard</h2>
+      <p>See recent predictions, feedback badges, and quick links to learning tools.</p>
+      <a href="/dashboard">Go to Dashboard →</a>
+    </div>
+
+    <div class="component-card">
+      <h2>📚 Materials</h2>
+      <p>Access curated study resources, handouts, and reference guides.</p>
+      <a href="/materials">Explore Materials →</a>
+    </div>
+
+    <div class="component-card">
+      <h2>🎥 Videos</h2>
+      <p>Watch educational videos tailored to your learning style and level.</p>
+      <a href="/videos">Watch Videos →</a>
+    </div>
+
+    <div class="component-card">
+      <h2>📝 Tests</h2>
+      <p>Take practice quizzes and track your performance over time.</p>
+      <a href="/tests">Start Tests →</a>
+    </div>
+  </div>
+</body>
+</html>

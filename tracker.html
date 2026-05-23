@@ -1,0 +1,46 @@
+document.addEventListener("DOMContentLoaded", () => {
+  const form = document.getElementById("predict-form");
+  const outputBox = document.getElementById("prediction-output");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const formData = new FormData(form);
+    const payload = {};
+    formData.forEach((value, key) => {
+      payload[key] = value;
+    });
+
+    try {
+      const response = await fetch("/predict", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+
+      const result = await response.json();
+
+      if (result.LearningLevel && result.ConfidenceScore !== undefined) {
+        let badge = "";
+        if (result.ConfidenceScore >= 90) {
+          badge = "🌟 Excellent match!";
+        } else if (result.ConfidenceScore >= 70) {
+          badge = "👍 Good confidence";
+        } else {
+          badge = "🤔 Needs review";
+        }
+
+        outputBox.innerHTML = `
+          <div>🧠 <strong>Learning Level:</strong> ${result.LearningLevel}</div>
+          <div>📈 <strong>Confidence Score:</strong> ${result.ConfidenceScore}%</div>
+          <div>${badge}</div>
+        `;
+      } else {
+        outputBox.innerHTML = `<div>⚠️ Prediction failed. Please check your inputs.</div>`;
+      }
+    } catch (err) {
+      console.error("Prediction error:", err);
+      outputBox.innerHTML = `<div>⚠️ Server error. Try again later.</div>`;
+    }
+  });
+});

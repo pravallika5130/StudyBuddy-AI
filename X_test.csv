@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>StudyBuddy Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="{{ url_for('static', filename='js/dashboard.js') }}" defer></script>
+</head>
+<body>
+  <div class="dashboard-container">
+    <h1 class="title">📊 StudyBuddy Dashboard</h1>
+
+    <!-- 🔮 Recent Predictions -->
+    <div class="box predictions">
+      <h2>Recent Predictions</h2>
+      <div id="prediction-list">
+        <!-- Filled dynamically -->
+      </div>
+    </div>
+
+    <!-- 📈 Progress Tracker -->
+    <div class="box progress">
+      <h2>Progress Tracker</h2>
+      <canvas id="progressChart"></canvas>
+    </div>
+
+    <!-- 🧞 Recommended Actions -->
+    <div class="box actions">
+      <h2>Recommended Actions</h2>
+      <ul id="recommendations">
+        <!-- Filled dynamically -->
+      </ul>
+    </div>
+
+    <!-- 🎖️ Feedback Badges -->
+    <div class="box badges">
+      <h2>Feedback Badges</h2>
+      <div class="badge-grid">
+        <div class="badge">🎯 Focused Learner</div>
+        <div class="badge">💤 Sleep Master</div>
+        <div class="badge">📚 Consistent Achiever</div>
+      </div>
+    </div>
+
+    <!-- ⚡ Quick Links -->
+    <div class="box quick-links">
+      <h2>Quick Links</h2>
+      <div class="link-grid">
+        <a href="/tracker" class="link-btn">📊 Tracker</a>
+        <a href="/chatbot" class="link-btn">🧞 Chatbot</a>
+        <a href="/predict" class="link-btn">🔍 Predict</a>
+        <a href="/feedback" class="link-btn">💬 Feedback</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

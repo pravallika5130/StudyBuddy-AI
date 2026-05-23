@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>StudyBuddy Video Lessons</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(to right, #1a1a1a, #2a0a3c);
+      color: #ffa500;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .title {
+      font-size: 56px;
+      font-weight: bold;
+      text-shadow: 0 0 12px #ffae42;
+      margin-bottom: 20px;
+    }
+
+    .genie-gif {
+      max-width: 280px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #ffae42;
+      margin-bottom: 30px;
+    }
+
+    .video-card {
+      background-color: #3a1a4d;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #ffae42;
+      width: 90%;
+      margin: 30px auto;
+    }
+
+    .video-card h2 {
+      font-size: 28px;
+      text-shadow: 0 0 8px #ffae42;
+      margin-bottom: 15px;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 560px;
+      height: 315px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px #ffae42;
+      margin: 15px auto;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="title">🎥 StudyBuddy Video Lessons</h1>
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNm9ndHlmM3lxYW9lejgyZnBzOHB3MHZodnRkMjhsZnlnamQyanVxMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rdgcZz15HZ3vUmYHlO/giphy.gif" alt="Genie Video" class="genie-gif" />
+
+  <!-- CLASS 8 -->
+  <div class="video-card">
+    <h2>📘 Class 8 Science Playlists</h2>
+    <iframe src="https://www.youtube.com/embed/videoseries?list=PLVLoWQFkZbhWUuRSQ7QqHULSaNp77n9GE" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/videoseries?list=PLcJiYBaxEj80-gn5ewxbLJ3jbQux66eVO" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/videoseries?list=PL9vL8QnJ37pL1c8jVDjqpzFxl8kTR8cJ6" allowfullscreen></iframe>
+  </div>
+
+  <!-- CLASS 9 -->
+  <div class="video-card">
+    <h2>📗 Class 9 English & Maths Playlists</h2>
+    <iframe src="https://www.youtube.com/embed/videoseries?list=PL34cC9L-695J-fuRkIExGEa4AzkhIpNF6" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/videoseries?list=PLVLoWQFkZbhVInmJUUcYTyDPY4DDKeaCR" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/videoseries?list=PLhrnHPBcOqMnJRrFRN8Dyn_FMbvpELL_k" allowfullscreen></iframe>
+  </div>
+
+  <!-- CLASS 10 -->
+  <div class="video-card">
+    <h2>📙 Class 10 Maths Playlists</h2>
+    <iframe src="https://www.youtube.com/embed/videoseries?list=PLhrnHPBcOqMkgNnCTiqhTJm_LY9C1nWXV" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/videoseries?list=PLhf4hr_x5XySmm4w1Q8MIGhUL0e4eVRYt" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/videoseries?list=PLv2hpilqtBVnryqqJIIbgNP2ieyWb-CRT" allowfullscreen></iframe>
+  </div>
+
+</body>
+</html>

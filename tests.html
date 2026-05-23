@@ -1,0 +1,61 @@
+document.addEventListener("DOMContentLoaded", async () => {
+  // 📊 Load progress chart
+  const ctx = document.getElementById("progressChart").getContext("2d");
+
+  try {
+    const response = await fetch("/tracker/data");
+    const data = await response.json();
+
+    if (!data.labels.length || !data.scores.length) {
+      console.error("No data received from /tracker/data");
+      return;
+    }
+
+    new Chart(ctx, {
+      type: "bar",
+      data: {
+        labels: data.labels,
+        datasets: [{
+          label: "Avg Final Score by Learning Level",
+          data: data.scores,
+          backgroundColor: "rgba(255, 165, 0, 0.6)",
+          borderColor: "#ffa500",
+          borderWidth: 2
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: {
+            labels: {
+              color: "#f5f5dc",
+              font: { family: "Cairo", size: 14 }
+            }
+          }
+        },
+        scales: {
+          x: { ticks: { color: "#f5f5dc" }, grid: { color: "#444" } },
+          y: { ticks: { color: "#f5f5dc" }, grid: { color: "#444" } }
+        }
+      }
+    });
+  } catch (err) {
+    console.error("Error loading dashboard chart:", err);
+  }
+
+  // 🔮 Load recent predictions (placeholder)
+  const predictionList = document.getElementById("prediction-list");
+  predictionList.innerHTML = `
+    <div>🧠 Intermediate Learner – 82%</div>
+    <div>📘 Visual Style – 76%</div>
+    <div>⏱️ Needs more sleep – 68%</div>
+  `;
+
+  // 🧞 Load recommended actions (placeholder)
+  const recommendations = document.getElementById("recommendations");
+  recommendations.innerHTML = `
+    <li>💡 Try concept maps for visual learning</li>
+    <li>🛌 Increase sleep to 7+ hours</li>
+    <li>📈 Review past scores weekly</li>
+  `;
+});
